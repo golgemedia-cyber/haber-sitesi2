@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NovaNews - Güncel, güvenilir ve çok dilli haber portalı.">
+    <meta name="theme-color" content="#D32F2F">
+    <title>NovaNews</title>
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" href="assets/NovaNews.png">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header & Nav -->
+    <header id="main-header">
+        <div class="container header-content">
+            <div class="logo">
+                <img src="assets/NovaNews.png" alt="NovaNews Logo" onerror="this.src='https://via.placeholder.com/150x50?text=NovaNews'">
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#" data-lang="home" class="active">Ana Sayfa</a></li>
+                    <li><a href="#" data-lang="world">Dünya</a></li>
+                    <li><a href="#" data-lang="tech">Teknoloji</a></li>
+                    <li><a href="#" data-lang="sports">Spor</a></li>
+                    <li><a href="#" data-lang="economy">Ekonomi</a></li>
+                </ul>
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Haber ara...">
+                    <button id="searchBtn">🔍</button>
+                </div>
+                <div class="lang-switch">
+                    <select id="langSelect">
+                        <option value="tr">TR</option>
+                        <option value="en">EN</option>
+                        <option value="de">DE</option>
+                        <option value="ru">RU</option>
+                    </select>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Hero Slider -->
+        <section id="hero-slider" class="fade-in">
+            <div class="slider-container">
+                <!-- JS ile doldurulacak -->
+            </div>
+        </section>
+
+        <div class="content-wrapper">
+            <!-- Ana Haber Grid -->
+            <section id="news-grid" class="fade-in">
+                <h2 class="section-title" data-lang="latestNews">Son Dakika</h2>
+                <div class="grid-container">
+                    <!-- JS ile doldurulacak -->
+                </div>
+            </section>
+
+            <!-- Sidebar (Popüler Haberler) -->
+            <aside id="popular-news" class="fade-in">
+                <h3 class="section-title" data-lang="popular">Popüler Haberler</h3>
+                <div class="list-container">
+                    <!-- JS ile doldurulacak -->
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <h3>NovaNews</h3>
+                <p data-lang="footerDesc">Güvenilir haber kaynağı.</p>
+            </div>
+            <div class="social-links">
+                <a href="https://www.instagram.com/eneskutalp?igsh=MWczY21ydTNyem8xbQ==" target="_blank" class="insta-btn">
+                    <span>Instagram</span>
+                </a>
+            </div>
+            <div class="copyright">
+                &copy; 2023 NovaNews. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    <script>
+        // PWA Service Worker Registration
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('sw.js')
+                .then(() => console.log('Service Worker Registered'));
+        }
+    </script>
+</body>
+</html>
